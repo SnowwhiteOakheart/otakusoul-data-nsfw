@@ -107,6 +107,15 @@
       "otakusoul_nsfw": true,
       "otakusoul_music": {
         "theme": "playful cat-like synth pluck, smug and cute"
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "playful": 50,
+          "cuddly": 35,
+          "curious": 15
+        },
+        "favorite": "cake",
+        "disliked": "onigiri"
       }
     }
   }

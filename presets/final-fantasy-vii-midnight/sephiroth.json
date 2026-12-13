@@ -92,6 +92,14 @@
           "boss",
           "tension"
         ]
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "shy": 70,
+          "lazy": 30
+        },
+        "favorite": "tea",
+        "disliked": "cake"
       }
     }
   }

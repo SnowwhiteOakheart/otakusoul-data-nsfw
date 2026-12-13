@@ -102,6 +102,14 @@
       "otakusoul_nsfw": true,
       "otakusoul_music": {
         "theme": "late-night radio jingle on soft electric piano, earnest and warm"
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "playful": 50,
+          "cuddly": 50
+        },
+        "favorite": "cake",
+        "disliked": "tea"
       }
     }
   }
